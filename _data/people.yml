@@ -20,7 +20,7 @@ students:
     website: "https://xin-wang-kr.github.io"
 
   - name: "Xuanchi Li"
-    role: "Master Student"
+    role: "PhD Student"
     image: "/assets/headshots/xuanchi.jpg"
     bio: "Research interests in complexity theory, network science, and graph machine learning. Focuses on exploring and recovering connections in data."
 
